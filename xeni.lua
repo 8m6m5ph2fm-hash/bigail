@@ -9,7 +9,7 @@
 -- 2. Format: "UsernameRoblox",   <-- jangan lupa tanda koma!
 -- 3. Huruf besar/kecil ga masalah, otomatis disamain
 local WHITELIST = {
-    "m4rkyxtrashub",     -- owner
+    "markyhxh",     -- owner
     -- tambahin username di bawah sini:
 
 }
